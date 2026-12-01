@@ -73,8 +73,8 @@ export default function Contact() {
               <HiOutlinePhone className="text-blush-600 mt-1" size={20} />
               <div>
                 <p className="text-sm font-medium text-stone-700">{t.contact.callWorkshop}</p>
-                <a href={`tel:${SOCIAL_LINKS.workshopPhone.replace(/\s/g, "")}`} className="text-blush-700 font-semibold">
-                  {SOCIAL_LINKS.workshopPhone}
+                <a href={`tel:${SOCIAL_LINKS.ordersPhone.replace(/\s/g, "")}`} className="text-blush-700 font-semibold">
+                  {SOCIAL_LINKS.ordersPhone}
                 </a>
               </div>
             </div>
@@ -82,8 +82,8 @@ export default function Contact() {
               <HiOutlinePhone className="text-blush-600 mt-1" size={20} />
               <div>
                 <p className="text-sm font-medium text-stone-700">{t.contact.callOrders}</p>
-                <a href={`tel:${SOCIAL_LINKS.ordersPhone.replace(/\s/g, "")}`} className="text-blush-700 font-semibold">
-                  {SOCIAL_LINKS.ordersPhone}
+                <a href={`tel:${SOCIAL_LINKS.workshopPhone.replace(/\s/g, "")}`} className="text-blush-700 font-semibold">
+                  {SOCIAL_LINKS.workshopPhone}
                 </a>
               </div>
             </div>
