@@ -48,7 +48,6 @@ export default function Footer() {
             <li><Link to="/collections" className="hover:text-gold-200 transition">{t.nav.collections}</Link></li>
             <li><Link to="/a-propos" className="hover:text-gold-200 transition">{t.nav.about}</Link></li>
             <li><Link to="/contact" className="hover:text-gold-200 transition">{t.nav.contact}</Link></li>
-            <li><Link to="/espace-vendeur" className="hover:text-gold-200 transition">{t.nav.dashboard}</Link></li>
           </ul>
         </div>
 
