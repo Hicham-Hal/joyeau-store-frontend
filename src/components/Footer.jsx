@@ -56,10 +56,10 @@ export default function Footer() {
           <h4 className="font-serif text-lg mb-4 text-gold-200">{t.footer.contactUs}</h4>
           <ul className="space-y-2.5 text-sm text-rose-100/70">
             <li className="flex items-center gap-2">
-              <FaPhoneAlt size={12} /> {SOCIAL_LINKS.workshopPhone} {t.footer.phoneOrderDt}
+              <FaPhoneAlt size={12} /> {SOCIAL_LINKS.ordersPhone}
             </li>
             <li className="flex items-center gap-2">
-              <FaPhoneAlt size={12} /> {SOCIAL_LINKS.ordersPhone} {t.footer.phoneOrderGr}
+              <FaPhoneAlt size={12} /> {SOCIAL_LINKS.workshopPhone} | {t.footer.phoneOrderGr}
             </li>
             <li>{t.contact.address}</li>
           </ul>
