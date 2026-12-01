@@ -3,5 +3,5 @@ export const SOCIAL_LINKS = {
   tiktok: "https://tiktok.com/@joyau_brillant_batna_?_r=1&_t=ZS-9BrCQlaJGn0",
   whatsapp: "https://wa.me/213652663554",
   workshopPhone: "0784467126",
-  ordersPhone: "0652663554",
+  ordersPhone: "0774827266",
 };
