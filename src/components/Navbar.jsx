@@ -190,12 +190,12 @@ export default function Navbar() {
                 <FaWhatsapp size={22} /> WhatsApp
               </a>
 
-              <NavLink
+              {/* <NavLink
                 to="/espace-vendeur"
                 className="flex items-center justify-center gap-2 text-xs text-stone-400 py-1"
               >
                 <HiOutlineLockClosed size={14} /> {t.nav.dashboard}
-              </NavLink>
+              </NavLink> */}
             </div>
           </motion.aside>
         </>
