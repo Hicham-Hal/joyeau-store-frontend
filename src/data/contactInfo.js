@@ -1,7 +1,7 @@
 export const SOCIAL_LINKS = {
-  instagram: "https://instagram.com/joyau.brillant.batna",
-  tiktok: "https://tiktok.com/@joyau.brillant.batna",
-  whatsapp: "https://wa.me/213555000000",
-  workshopPhone: "0555 00 00 00",
-  ordersPhone: "0666 11 11 11",
+  instagram: "https://instagram.com/joyau_brillant_batna_?cnvx=OHh3Z3Z5MDFxOTkz",
+  tiktok: "https://tiktok.com/@joyau_brillant_batna_?_r=1&_t=ZS-9BrCQlaJGn0",
+  whatsapp: "https://wa.me/213652663554",
+  workshopPhone: "0784467126",
+  ordersPhone: "0652663554",
 };
