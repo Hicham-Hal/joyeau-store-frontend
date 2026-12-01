@@ -208,6 +208,8 @@ export const translations = {
       contactUs: "Contact",
       followUs: "Suivez-nous",
       rights: "Tous droits réservés.",
+      phoneOrderGr: "Commandes en gros",
+      phoneOrderDt: "Commandes au détail"
     },
     upload: {
       choose: "Importer (téléphone / PC)",
@@ -552,6 +554,8 @@ export const translations = {
       contactUs: "اتصل بنا",
       followUs: "تابعونا",
       rights: "جميع الحقوق محفوظة.",
+      phoneOrderGr: "طلبات الجملة",
+      phoneOrderDt: "طلبات التجزئة"
     },
     upload: {
       choose: "رفع (من الهاتف / الكمبيوتر)",
